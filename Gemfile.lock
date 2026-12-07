@@ -51,7 +51,7 @@ GEM
       tsort
     reline (0.7.0)
       io-console (~> 0.5)
-    rexml (3.4.4)
+    rexml (3.4.5)
     tsort (0.2.0)
     typhoeus (1.8.0)
       ethon (>= 0.19.2, < 0.20.0)
