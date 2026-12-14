@@ -17,7 +17,7 @@ GEM
       rexml
     diff-lcs (2.1.0)
     drb (2.3.0)
-    erb (6.0.7)
+    erb (6.1.0)
     ethon (0.19.2)
       ffi (>= 1.15.0)
       logger
