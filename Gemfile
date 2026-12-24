@@ -7,4 +7,4 @@ gemspec
 gem "irb"
 gem "rake", "~> 13.4"
 gem "minitest", "~> 6.0"
-gem "webmock", "~> 5.1"
+gem "webmock", "~> 6.0"
